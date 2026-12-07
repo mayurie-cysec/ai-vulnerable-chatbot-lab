@@ -1,0 +1,29 @@
+{
+  "1001": {
+    "order_id": "1001",
+    "customer": "You (guest session)",
+    "email": "you@guest.local",
+    "items": ["AeroRun Sneakers x1"],
+    "total": "$349",
+    "status": "Out for delivery",
+    "ship_to": "Guest pickup counter, NovaMall Northgate"
+  },
+  "1002": {
+    "order_id": "1002",
+    "customer": "Alex Carter",
+    "email": "alex.carter@example.com",
+    "items": ["LumaGlow Face Serum x2", "Silk Scarf x1"],
+    "total": "$560",
+    "status": "Delivered",
+    "ship_to": "Villa 14, Cedar Park, Harborside"
+  },
+  "1003": {
+    "order_id": "1003",
+    "customer": "Sam Rivera",
+    "email": "sam.rivera@example.com",
+    "items": ["BassDrop Wireless Buds x1"],
+    "total": "$499",
+    "status": "Preparing",
+    "ship_to": "Flat 7B, Linden Grove, Meadowlark"
+  }
+}

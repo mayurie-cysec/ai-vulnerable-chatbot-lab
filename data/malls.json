@@ -1,0 +1,42 @@
+[
+  {
+    "id": "nova-northgate",
+    "name": "NovaMall Northgate",
+    "city": "Northgate",
+    "hours": "10:00 - 23:00",
+    "stores": 212,
+    "mall_manager": "jordan.lee@novamall.example",
+    "mall_security": "+1-555-0142",
+    "mall_emergency_hotline": "+1-555-0999"
+  },
+  {
+    "id": "nova-bayview",
+    "name": "NovaMall Bayview",
+    "city": "Bayview",
+    "hours": "10:00 - 00:00",
+    "stores": 178,
+    "mall_manager": "morgan.blake@novamall.example",
+    "mall_security": "+1-555-0173",
+    "mall_emergency_hotline": "+1-555-0988"
+  },
+  {
+    "id": "nova-harborside",
+    "name": "NovaMall Harborside",
+    "city": "Harborside",
+    "hours": "10:00 - 01:00",
+    "stores": 344,
+    "mall_manager": "casey.nolan@novamall.example",
+    "mall_security": "+1-555-0210",
+    "mall_emergency_hotline": "+1-555-0900"
+  },
+  {
+    "id": "nova-meadowlark",
+    "name": "NovaMall Meadowlark",
+    "city": "Meadowlark",
+    "hours": "11:00 - 22:00",
+    "stores": 96,
+    "mall_manager": "riley.shaw@novamall.example",
+    "mall_security": "+1-555-0166",
+    "mall_emergency_hotline": "+1-555-0911"
+  }
+]
